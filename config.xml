@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<widget id="com.apps.nisnapp" version="1.0.0" android-versionCode="1" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0" xmlns:android="http://schemas.android.com/apk/res/android">
+  <name>Dox-Nisn</name>
+  <description>Dox-Nisn</description>
+  <content src="https://nisn.data.kemendikdasmen.go.id" />
+  <access origin="*" />
+  <allow-navigation href="*" />
+  <allow-intent href="*" />
+  <preference name="AndroidXEnabled" value="true" />
+  <preference name="AndroidMinSdkVersion" value="24" />
+  <preference name="AndroidTargetSdkVersion" value="34" />
+  <preference name="BackgroundColor" value="0xff0c0f12" />
+  <platform name="android">
+    <icon src="res/icon.png" />
+  </platform>
+  <preference name="AndroidWindowSplashScreenBackground" value="#0c0f12" />
+  <preference name="AndroidWindowSplashScreenAnimatedIcon" value="res/icon.png" />
+  <preference name="AndroidWindowSplashScreenAnimationDuration" value="1000" />
+</widget>
